@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36348711/README.md)
 # OSLab - Interactive Operating System Simulator (gamified edition)
 
 An **educational, user-space simulator** that teaches Operating Systems algorithms through
