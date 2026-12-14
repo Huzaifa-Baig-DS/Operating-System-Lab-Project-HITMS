@@ -1,1 +1,2 @@
--r "OS Lab-Interactive-OS-Simulator/requirements.txt"
+streamlit>=1.30
+matplotlib>=3.7
